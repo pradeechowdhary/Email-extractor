@@ -1,0 +1,10 @@
+pandas
+tldextract
+requests
+beautifulsoup4
+lxml
+dnspython
+pdfminer.six
+httpx
+pydantic
+pyyaml
